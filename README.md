@@ -1,16 +1,25 @@
+<div align="center">
+
+<img src="icon.png" width="96" alt="Zajil icon: a pigeon carrying a file">
+
 # Zajil · زاجل
 
 **Send photos, videos and files between your Android phone and your TV, over Wi-Fi.**
 
-*Zajil* is Arabic for a homing pigeon. In the app, a pigeon carries your file from one device to the other, and its path is the progress bar.
+[![Latest release](https://img.shields.io/github/v/release/AW5X/Zajil?label=release&color=0C7A5E)](https://github.com/AW5X/Zajil/releases/latest)
+![Android 7.0 or later](https://img.shields.io/badge/Android-7.0%2B-0C7A5E)
+![Android TV](https://img.shields.io/badge/Android_TV-supported-0C7A5E)
+![Arabic and English](https://img.shields.io/badge/language-Arabic_%7C_English-0C7A5E)
 
-<p align="center">
-  <img src="Zajil%20EN%201%20Phone%20to%20TV.png" width="30%" alt="Home screen with a TV found and ready to receive">
-  <img src="Zajil%20EN%202%20Sending.png" width="30%" alt="Files on their way from the phone to the TV">
-  <img src="Zajil%20EN%203%20Approval.png" width="30%" alt="Question asking whether to accept files from the TV">
-  <img src="Zajil%20EN%204%20File%20options.png" width="30%" alt="Options for a received picture">
-  <img src="Zajil%20EN%205%20Dark%20mode%20search.png" width="30%" alt="Searching for the TV in dark mode">
-</p>
+### [Download the APK](https://github.com/AW5X/Zajil/releases/latest)
+
+[Features](#features) · [Screenshots](#screenshots) · [Install](#install) · [Use](#use) · [Permissions](#permissions) · [بالعربية](#بالعربية)
+
+</div>
+
+![A phone sending four files to a TV, both showing the pigeon 64% of the way](screenshots/preview.jpg)
+
+*Zajil* is Arabic for a homing pigeon. In the app, a pigeon carries your file from one device to the other, and its path is the progress bar.
 
 ## Features
 
@@ -22,6 +31,27 @@
 - **Arabic and English:** follows the device's language, or the one you choose in the settings.
 - **One small APK** for both phone and TV, under 1 MB.
 
+## Screenshots
+
+### On the TV
+
+<p align="center">
+  <img src="screenshots/tv-1-home.jpg" width="49%" alt="TV home screen with the files received last">
+  <img src="screenshots/tv-3-arrived.jpg" width="49%" alt="Four files have arrived, with a button to show them on screen">
+</p>
+
+### On the phone
+
+<p align="center">
+  <img src="screenshots/phone-1-home.jpg" width="32%" alt="Home screen with a TV found and ready to receive">
+  <img src="screenshots/phone-2-sending.jpg" width="32%" alt="Files on their way from the phone to the TV">
+  <img src="screenshots/phone-3-approval.jpg" width="32%" alt="Question asking whether to accept files from the TV">
+  <img src="screenshots/phone-4-options.jpg" width="32%" alt="Options for a received picture">
+  <img src="screenshots/phone-5-dark.jpg" width="32%" alt="Searching for the TV in dark mode">
+</p>
+
+Names and numbers in the pictures are examples.
+
 ## Requirements
 
 - Android 7.0 or later on both devices.
@@ -30,7 +60,7 @@
 
 ## Install
 
-1. Download the APK from [Releases](../../releases/latest) and open it on your phone.
+1. Download the APK from [Releases](https://github.com/AW5X/Zajil/releases/latest) and open it on your phone.
 2. On the TV, install the same APK. If the TV has a browser or the Downloader app, open Zajil on the phone and type the address it shows, such as `192.168.1.7:7070`, to get the app straight from your phone.
 
 Android may ask you to allow installing apps from this source.
@@ -60,18 +90,22 @@ To change the language, tap the gear at the top of the screen.
 
 There is no account and no server, and files go only from one of your devices to the other. Zajil does not add encryption of its own, so on a shared network use it only where you trust the network.
 
+## Problems and ideas
+
+Open an [issue](https://github.com/AW5X/Zajil/issues) and say which phone, TV and Android versions you use. This repository holds the app's releases and guide; the source code is not published here.
+
 ---
 
 <div dir="rtl">
 
 ## بالعربية
 
-**زاجل** تطبيق لنقل الصور والفيديو والملفات بين هاتف أندرويد والتلفاز عبر الواي فاي، بالاتجاهين.
+**زاجل** تطبيق لنقل الصور والفيديو والملفات بين هاتف أندرويد والتلفاز عبر الواي فاي، بالاتجاهين. بلا سلك وبلا حساب، ولا يصلك شيء من دون موافقتك.
 
-1. نزّل ملف APK من [صفحة الإصدارات](../../releases/latest)، وثبّته على الهاتف وعلى التلفاز.
+1. نزّل ملف APK من [صفحة الإصدارات](https://github.com/AW5X/Zajil/releases/latest)، وثبّته على الهاتف وعلى التلفاز.
 2. افتح زاجل على الجهازين، وهما على الشبكة نفسها.
 3. اختر الملفات، ثم وافق على الطلب من الجهاز الآخر.
 
-تُحفظ الملفات المستلمة في مجلد `Download/Zajil`. يعمل التطبيق على أندرويد 7 فأحدث، بالعربية والإنكليزية.
+تُحفظ الملفات المستلمة في مجلد `Download/Zajil`. يعمل التطبيق على أندرويد 7 فأحدث، بالعربية والإنكليزية، ويمكنك تغيير اللغة من رمز الترس أعلى الشاشة.
 
 </div>

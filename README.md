@@ -13,7 +13,7 @@
 
 ### [Download the APK](https://github.com/AW5X/Zajil/raw/main/Zajil-1.4.apk)
 
-[Features](#features) · [Screenshots](#screenshots) · [Install](#install) · [Use](#use) · [Permissions](#permissions) · [بالعربية](#بالعربية)
+[Features](#features) · [Screenshots](#screenshots) · [Install](#install) · [Use](#use) · [Permissions](#permissions) · [Changelog](CHANGELOG.md) · [بالعربية](#بالعربية)
 
 </div>
 
@@ -66,7 +66,7 @@ Names and numbers in the pictures are examples.
 
 Android may ask you to allow installing apps from this source.
 
-From version 1.4 on, Zajil updates itself: it looks for a newer version when you open it, at most every six hours. You can also look in the settings, under the gear. Versions before 1.4 need this one installed by hand, over the old one.
+From version 1.4 on, Zajil updates itself: it looks for a newer version when you open it, at most every six hours. You can also look in the settings, under the gear. Versions before 1.4 need this one installed by hand, over the old one. The [changelog](CHANGELOG.md) lists what each version brought.
 
 ## Use
 
